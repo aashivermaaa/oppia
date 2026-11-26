@@ -231,7 +231,8 @@ describe('ClassroomNavigationLinksComponent', () => {
     tick();
     fixture.detectChanges();
 
-    const classroomCard = fixture.nativeElement.querySelector('.classroom-item');
+    const classroomCard =
+      fixture.nativeElement.querySelector('.classroom-item');
     expect(classroomCard.tagName).toBe('A');
     expect(classroomCard.getAttribute('href')).toBe('/learn/math');
     expect(classroomCard.querySelector('a')).toBeNull();
